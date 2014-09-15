@@ -4,7 +4,7 @@
     "credentials": {
       "access_key_id": "access-key",
       "secret_access_key": "secret-key",
-      "uri": "http://access-key:secret-key@host/service-instance-some_guid"
+      "uri": "http://access-key:secret-key@p-riakcs.domain.com/service-instance-some_guid"
     },
   ```
 

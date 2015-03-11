@@ -1,0 +1,1 @@
+These are now published with [Github Releases](/cloudfoundry/cf-riak-cs-release/releases).
